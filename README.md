@@ -56,18 +56,4 @@ The dataset includes:
 Example sources:
 - Kaggle Book Dataset
 
----
-book-recommendation-system/
-│
-├── data/
-│   ├── Books.csv
-│   ├── Ratings.csv
-│
-├── notebooks/
-│   └── Book_Recommendation_System.ipynb
-│
-├── models/
-│   ├── model.pkl
-│
-├── requirements.txt
-└── README.md
+
